@@ -10,36 +10,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-mo7mels-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mo7mels)
 [![Instagram](https://img.shields.io/badge/Instagram-ku.i44-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ku.i44)
 
-<img src="https://komarev.com/ghpvc/?username=mo7mels&style=for-the-badge&color=00ff9c&label=PLAYERS" />
-
-</div>
-
----
-
-## 🎮 Player Profile
-
-| Stat | Value |
-|------|-------|
-| 👤 Player | **mo7mels** |
-| ⚔️ Class | Developer |
-| 🌍 Language | English |
-| ❤️ Health | ▰▰▰▰▰▰▰▰▰▰ 100% |
-| ⚡ Energy | ▰▰▰▰▰▰▰▰▱▱ 80% |
-| 🧠 Skill | ▰▰▰▰▰▰▰▰▰▱ 90% |
-| 🎯 Focus | ▰▰▰▰▰▰▰▰▰▰ 100% |
-
----
-
-## 🏆 Achievements Unlocked
-
-| | Achievement | Description |
-|---|-------------|-------------|
-| 🥇 | **First Blood** | Created my first project on GitHub |
-| 💎 | **Gem Collector** | Built the **gems-** repository |
-| 🚀 | **Level Up** | Write your achievement here |
-| 🎬 | **Content Creator** | Write your achievement here |
-| ⭐ | **Rising Star** | Write your achievement here |
-| 🔥 | **On Fire** | Write your achievement here |
+<img src="https://komarev.com/ghpvc/?use
 
 <div align="center">
 
@@ -49,7 +20,6 @@
 
 ---
 
-## 📊 Game Stats
 
 <div align="center">
 
